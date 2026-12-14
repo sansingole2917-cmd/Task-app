@@ -1,19 +1,23 @@
 {
+  "id": "/Task-app/",
   "name": "My Tasks",
   "short_name": "Tasks",
-  "start_url": "./index.html",
+  "description": "Offline daily task and priority manager",
+  "start_url": "/Task-app/index.html",
+  "scope": "/Task-app/",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "icon-512.png",
+      "src": "icon-512.jpg",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/jpeg",
+      "purpose": "any"
     }
   ]
 }
+
 
 
